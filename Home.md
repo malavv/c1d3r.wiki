@@ -21,3 +21,6 @@ This wiki will be the host of informational pages accessible from the applicatio
 ```Yeast Nutrient```
 (Northern) says ¼ tsp per gal.
 (Wine) for the weight of 1 tsp.
+
+```tanninG```
+Recommendation found says ¼ tsp per gallon is max you want. So it's top of the scale.
