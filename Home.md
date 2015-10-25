@@ -6,9 +6,14 @@ This wiki will be the host of informational pages accessible from the applicatio
 
 * (Northern) https://www.northernbrewer.com/documentation/cider.pdf
 * (Nash) http://www.nashwoodwinery.com/Equivalency_Tables.pdf
+* (Wine) http://winemaking.jackkeller.net/measures.asp
 ---
 **Data**
 
 ```isCloudy``` && ```pecticEnzymeInG```
+(Northern) says ½ tsp per 1 gal.
+(Nash) for the weight of 1 tsp.
 
-The information on pectic Enzyme and its quantity is taken from (Northern). Their recommendation is 0.5 tsp per gal. It's first converted from gal to l, then 
+```Potassium Metabisulfite```
+(Northern) says ¼ tsp per 5 gal.
+(Wine) for the weight of 1 tsp.
