@@ -1,4 +1,6 @@
-Welcome to the c1d3r wiki!
+**Website**
+
+https://malavv.github.io/c1d3r/
 
 This wiki will be the host of informational pages accessible from the application, info about its development, and info about the equations|computation|reference used.
 
