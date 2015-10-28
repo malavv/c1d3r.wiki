@@ -11,7 +11,7 @@ Here you will find more information about the ingredients used, recommended quan
 * [[Custom Recipe]]
 * Dry Hard Cider
 * Low alcohol fresh hard cider
-* Contributing Recipe
+* [[Contributing Recipes]]
 
 ### References
 
