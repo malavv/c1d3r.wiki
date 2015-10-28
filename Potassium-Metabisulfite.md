@@ -28,14 +28,16 @@ Table of required PPM of SO2 per PH. Only 57% of the potassium metabisulfite wil
 ```javascript
 // PPM are mg/L
 var 
+  // Juice characteristics
+  volumeInL = 23,
+  juicePh = 4.0,
+  // Computation
   recommendedInPpm = 100.5, // From the table
   additionInPpm = recommendedInPpm / 0.57, // Correct for the disponibility of SO2
-  potMetaInG = additionInPpm * volumeInL / 1000 // /1000 for mg to g
-```
-PPM are mg/L. 
+  potMetaInG = additionInPpm * volumeInL / 1000; // /1000 for mg to g
 
-**Result**
-* Amount in G : 4.055
+console.log(potMetaInG.toFixed(2)); // 4.06
+```
 
 
 
