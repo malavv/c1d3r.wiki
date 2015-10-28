@@ -9,7 +9,7 @@ For each ingredient, you will find information on the substance, a reference to 
 * [[Pectic Enzyme]]
 * [[Yeast Nutrient]]
 * [[Tannin]]
-* [[Acid Addition]]
+* [[PH Correction]]
 
 ## Recipes
 * [[Custom Recipe]]
