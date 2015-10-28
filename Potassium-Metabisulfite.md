@@ -1,9 +1,9 @@
 Potassium metabisulfite is a necessary preservative and sanitization agent used in wine and cider making. It creates sulfur dioxide which helps killing wild yeast, bacteria, and mold. It is also a potent antioxidant which helps which the preservation of the cider.
 
 ## Equation
-Table of required PPM of SO2 per PH. Only 57% should come from your addition, the rest should come from the juice.
+Table of required PPM of SO2 per PH. Only 57% of the potassium metabisulfite will be converted to SO2.
 
-| PH    | PPM     |
+| PH    | PPM SO2 |
 | ----- |:-------:|
 | 2.9   |    9    |
 | 3.0   |   10.5  |
@@ -29,14 +29,13 @@ Table of required PPM of SO2 per PH. Only 57% should come from your addition, th
 // PPM are mg/L
 var 
   recommendedInPpm = 100.5, // From the table
-  additionInPpm = recommendedInPpm * 0.57,
+  additionInPpm = recommendedInPpm / 0.57, // Correct for the disponibility of SO2
   potMetaInG = additionInPpm * volumeInL / 1000 // /1000 for mg to g
 ```
 PPM are mg/L. 
 
 **Result**
-* Amount in G : 1.32
-
+* Amount in G : 4.055
 
 
 
