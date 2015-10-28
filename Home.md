@@ -5,11 +5,11 @@ If you want to use the application, please refer to it's [website](https://malav
 ## Ingredients
 For each ingredient, you will find information on the substance, a reference to the recommended quantities, and the formula used. Before modifying any formula in the application, it should be discussed and a test case should be put in the wiki.
 * [[Chaptalization]]
-* [[Potassium Metabisulfite]]
 * [[Pectic Enzyme]]
+* [[PH Correction]]
+* [[Potassium Metabisulfite]]
 * [[Yeast Nutrient]]
 * [[Tannin]]
-* [[PH Correction]]
 
 ## Recipes
 * [[Custom Recipe]]
