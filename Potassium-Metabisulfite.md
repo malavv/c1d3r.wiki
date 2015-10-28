@@ -36,7 +36,7 @@ var
   additionInPpm = recommendedInPpm / 0.57, // Correct for the disponibility of SO2
   potMetaInG = additionInPpm * volumeInL / 1000; // /1000 for mg to g
 
-console.log(recommendedInPpm.toFixed(2)); // 4.06
+console.log(potMetaInG.toFixed(2)); // 4.06
 ```
 
 
