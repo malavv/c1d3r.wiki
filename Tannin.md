@@ -3,7 +3,7 @@ Tannin is the astringent and leather tasting component found in fruit skins. The
 ## Equation
 The required amount of tannins depends on the quantity that is already in your apple juice. One may find apple juice which already has enough and do not need correction. For this reason, this step will assume that your juice has **no** tannin.
 
-Using [BeerBrew.com](https://beerbrew.com/adjusting-finished-cider-1/) as a reference, they suggest 160 PPM as the maximum amount of tannin one might want in its cider. Therefore, we ask the user for a value on a range of 0 to 10 and multiply this with the maximum amount.
+Using [BeerBrew.com](https://beerbrew.com/adjusting-finished-cider-1/) as a reference, they suggest 160 PPM as the maximum amount of tannin one might want in its cider. We convert the required level to a 0 to 1 scale and then multiply the max amount with this.
 
 ## Example
 
