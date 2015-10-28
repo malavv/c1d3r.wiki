@@ -1,14 +1,17 @@
 This wiki contains information regarding the development of the C1d3r application. Here you will find more details regarding the design choices and the homebrewing concepts that drivers this application.
 
+If you want to use the application, please refer to it's [website](https://malavv.github.io/c1d3r/).
+
 ## Ingredients
 Here you will find more information about the ingredients used, recommended quantities, and calculations used.
-* [Potassium Metabisulfite]
+* [[Chaptalization]]
+* [[Potassium Metabisulfite]]
 
-**Website**
-
-https://malavv.github.io/c1d3r/
-
-This wiki will be the host of informational pages accessible from the application, info about its development, and info about the equations|computation|reference used.
+## Recipes
+* [[Custom Recipe]]
+* Dry Hard Cider
+* Low alcohol fresh hard cider
+* Contributing Recipe
 
 ### Custom Recipe ###
 
