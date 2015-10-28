@@ -3,9 +3,13 @@ This wiki contains information regarding the development of the C1d3r applicatio
 If you want to use the application, please refer to it's [website](https://malavv.github.io/c1d3r/).
 
 ## Ingredients
-Here you will find more information about the ingredients used, recommended quantities, and calculations used.
+For each ingredient, you will find information on the substance, a reference to the recommended quantities, and the formula used. Before modifying any formula in the application, it should be discussed and a test case should be put in the wiki.
 * [[Chaptalization]]
 * [[Potassium Metabisulfite]]
+* [[Pectic Enzyme]]
+* [[Yeast Nutrient]]
+* [[Tannin]]
+* [[Acid Addition]]
 
 ## Recipes
 * [[Custom Recipe]]
@@ -30,10 +34,6 @@ Since this guide is interactive and dealing with varying quantities of juice, th
 ```isCloudy``` && ```pecticEnzymeInG```
 (Northern) says ½ tsp per 1 gal.
 (Nash) for the weight of 1 tsp.
-
-```Potassium Metabisulfite```
-(Northern) says ¼ tsp per 5 gal.
-(Wine) for the weight of 1 tsp.
 
 ```Yeast Nutrient```
 (Northern) says ¼ tsp per gal.
