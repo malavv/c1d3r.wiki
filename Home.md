@@ -1,3 +1,9 @@
+This wiki contains information regarding the development of the C1d3r application. Here you will find more details regarding the design choices and the homebrewing concepts that drivers this application.
+
+## Ingredients
+Here you will find more information about the ingredients used, recommended quantities, and calculations used.
+* [Potassium Metabisulfite]
+
 **Website**
 
 https://malavv.github.io/c1d3r/
