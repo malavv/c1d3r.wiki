@@ -18,12 +18,7 @@ Table of required PPM of SO2 per PH. Only 57% of the potassium metabisulfite wil
 | 3.9   |   80    |
 | 4.0   |  100.5  |
 
-## Test
-**Juice**
-* Volume in L : 23
-* Juice PH : 4
-
-**Computing**
+## Example
 
 ```javascript
 // PPM are mg/L
