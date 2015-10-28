@@ -22,6 +22,8 @@ This is a similar guide to what we are trying to do but in a static way. This is
 Since this guide is interactive and dealing with varying quantities of juice, the normal recommendation of tsp and tbsp would be difficult to match. This is why we convert everything to mass. In order to do so we need to convert volume of matter to mass, and this is done using these equivalency tables.
 * [Nashwood Winery](http://www.nashwoodwinery.com/Equivalency_Tables.pdf)
 * [Jack Keller](http://winemaking.jackkeller.net/measures.asp)
+
+
 ---
 **Data**
 
