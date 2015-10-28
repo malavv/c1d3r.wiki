@@ -25,12 +25,22 @@ Here are the formula used.
 ## Example
 
 ```javascript
+function getRequiredGravityPts(ABV, YE, CG) {
+  return (4 * ABV)/(525 * YE) - CG + 1;
+}
+function ppg2pKgL(ppg) {
+  return ppg * 2.20462 * 3.78541;
+}
 var 
   // Juice characteristics
   volumeInL = 23,
+  og = 1.042,
+  abv = 7.0,
+  ye = 0.75,
+  ppg = 46,
   // Computation
-  ppm = 528.34,
-  pecticEnzymeInG = ppm * volumeInL / 1000; // /1000 for mg to g
+  requiredKgPerL = (getRequiredGravityPts(abv, ye, og) * 1000) / ppg2pKgL(ppg),
+  chaptizeSugarKg = requiredKgPerL * volumeInL;
 
-console.log(pecticEnzymeInG.toFixed(2)); // 12.15
+console.log(chaptizeSugarKg.toFixed(2)); // 1.74
 ```
