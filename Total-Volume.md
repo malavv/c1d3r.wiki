@@ -10,13 +10,16 @@ var
   // Juice characteristics
   volumeInL = 22.5,
   og = 1.036,
+  abv = 11,
+  ye = 0.75,
   chaptizeSugarKg = 4.4,
-  fg = 1.111
+
   // Computation
+  fg = (4 * abv)/(525 * ye) + 1, // equation taken in part from Chapitalization section.
   initialMassKg = og * volumeInL,
   finalMassKg = initialMassKg + chaptizeSugarKg,
-  finalVolumeInL = finalMassKg / fg 
+  finalVolumeInL = finalMassKg / fg ;
 
-console.log(finalVolumeInL.toFixed(2));  // 24.94 L
+console.log(finalVolumeInL.toFixed(2));  // 24.92 L
 ```
 
